@@ -14,3 +14,65 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Hi, I'm MANOJ KUMAR N👋
+
+🎓 ARTIFICIAL INTELLIGENCE AND DATA SCIENCE Student | Saveetha Engineering College
+
+
+---
+
+## 🔭 About Me
+I am an Artificial Intelligence and Data Science student passionate about building AI projects, automation tools, and modern web applications.
+
+Currently learning:
+- Python Programming
+- Machine Learning
+- Generative AI
+- MLOps Basics
+- Web Development
+
+---
+
+## 🛠 Tech Stack & Tools
+
+### Languages
+- Python
+- C
+- HTML5
+- CSS3
+- JavaScript
+
+### AI & Data Science
+- Mathematics for AI
+- Statistics
+- Prompt Engineering
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- Linux
+
+---
+
+## 📊 GitHub Stats
+
+![Michael's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+
+---
+
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight)
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/manoj-kumar-n-874215372
+
+
+- Email: manojkumarnatarajn477@gmail.com
+
+---
+
