@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 # Hi, I'm MANOJ KUMAR N👋
 
-🎓 ARTIFICIAL INTELLIGENCE AND DATA SCIENCE Student | Saveetha Engineering College
+## 🎓 ARTIFICIAL INTELLIGENCE AND DATA SCIENCE | SAVEETHA ENGINNERING COLLEGE
 
 
 ---
@@ -26,9 +26,8 @@ I am an Artificial Intelligence and Data Science student passionate about buildi
 
 Currently learning:
 - Python Programming
-- Machine Learning
+- C Programming
 - Generative AI
-- MLOps Basics
 - Web Development
 
 ---
@@ -55,17 +54,6 @@ Currently learning:
 
 ---
 
-## 📊 GitHub Stats
-
-![Michael's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
-
----
-
-## 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight)
-
----
 
 ## 📫 Connect With Me
 
