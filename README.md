@@ -22,11 +22,12 @@ Here are some ideas to get you started:
 ---
 
 ## 🔭 About Me
-I am an Artificial Intelligence and Data Science student passionate about building AI projects, automation tools, and modern web applications.
+I am an Artificial Intelligence and Data Science student passionate about Artificial Intelligence and Technology, automation tools, and modern web applications.
 
 Currently learning:
 - Python Programming
 - C Programming
+- Java Programming
 - Generative AI
 - Web Development
 
